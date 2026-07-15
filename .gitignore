@@ -1,0 +1,12 @@
+# Ignore the virtual environment
+predict312_env/
+
+# Ignore local editor configurations
+.vscode/
+
+# Ignore large model files and tokenizers
+*.h5
+*.pkl
+
+# Ignore datasets
+*.csv
